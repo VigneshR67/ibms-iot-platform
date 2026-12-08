@@ -15,3 +15,27 @@ variable "environment" {
   type        = string
   default     = "dev"
 }
+
+variable "telemetry_topic" {
+  description = "MQTT telemetry topic filter"
+  type        = string
+  default     = "ibms/devices/+/telemetry"
+}
+
+variable "existing_iot_thing_name" {
+  description = "Name of the existing IoT Thing"
+  type        = string
+  default     = "TEMP-001"
+}
+
+variable "iot_thing_name" {
+  description = "AWS IoT Thing name"
+  type        = string
+  default     = "IBMS-TEMP-001"
+}
+
+variable "device_id" {
+  description = "Unique device identifier"
+  type        = string
+  default     = "TEMP-001"
+}
